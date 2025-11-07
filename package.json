@@ -1,0 +1,15 @@
+{
+  "name": "candidate-information-and-video-submission-portal",
+  "version": "1.0.0",
+  "description": "CandidateFormApp",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "candidate-information-video-portal"
+  },
+  "author": "Raghav",
+  "license": "ISC"
+}

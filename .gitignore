@@ -1,0 +1,24 @@
+# Node.js
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+.vscode/
+*.log
+
+# Frontend build
+client/node_modules/
+client/dist/
+client/build/
+
+# Backend build
+server/node_modules/
+server/dist/
+server/build/
+
+# Videos and uploads
+uploads/
+videos/
+*.mp4
+*.webm
